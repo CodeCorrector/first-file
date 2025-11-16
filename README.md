@@ -1,2 +1,1 @@
-# first-file
-First Python file
+This is my first project.
